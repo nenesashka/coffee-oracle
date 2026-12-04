@@ -15,11 +15,11 @@ async function buildWinter() {
   const { signs } = await import('../public/zavarilos-xmas/winter.js');
   let html = await readFile(original, 'utf8');
   html = html.replaceAll('assets/', '../zavarilos/assets/');
-  html = replaceOnce(html, "import { signs } from './../zavarilos/assets/signs-v1.js?v=2';", '');
-  html = replaceOnce(html, "'./../zavarilos/assets/share-card-v1.js?v=4'", "'./winter.js?v=2'");
+  html = replaceOnce(html, "import { signs } from './../zavarilos/assets/signs-v1.js?v=3';", '');
+  html = replaceOnce(html, "'./../zavarilos/assets/share-card-v1.js?v=5'", "'./winter.js?v=2'");
   html = replaceOnce(html, 'import { CARD_ASSET_FILES', 'import { signs, CARD_ASSET_FILES');
   html = replaceOnce(html, "'zavarilos-sign-seed'", "'zavarilos-xmas-sign-seed-v2'");
-  html = html.replaceAll('zavarilos.png', 'zavarilos-xmas.png');
+  html = html.replaceAll('lyceum-prediction.png', 'lyceum-winter-prediction.png');
   html = html.replaceAll('Какой сегодня будет день?', 'Что заварится в новом году?');
   html = html.replaceAll('Пусть так и будет', 'С новым годом!');
   html = html.replaceAll('кажется, это к лучшему', 'ну вот и чудеса');
@@ -29,9 +29,9 @@ async function buildWinter() {
   html = html.replaceAll('Выпекаем булочки…', 'Раскладываем имбирное печенье…');
   html = html.replaceAll('Раскладываем вырезки…', 'Подвешиваем ёлочные игрушки…');
   html = html.replaceAll('Бумажная вырезка слойки с ягодами', 'Бумажная вырезка мандарина');
-  html = html.replaceAll('<title>Заварилось · Лицей</title>', '<title>Заварилось · Новогодний выпуск Лицея</title>');
+  html = html.replaceAll('<title>Предсказания к кофе · Лицей</title>', '<title>Новогодние предсказания к кофе · Лицей</title>');
   html = html.replaceAll('content="#ed272e"', 'content="#892329"');
-  html = html.replaceAll('Заварилось — бумажное кофейное предсказание от Лицея.', 'Заварилось — новогодние предсказания к кофе от Лицея.');
+  html = html.replaceAll('Короткое предсказание к твоему кофе в Лицее.', 'Новогодние предсказания к кофе от Лицея.');
   for (const [asset, replacement] of [
     ['eye-v2.avif', 'bauble.png'], ['seal.avif', 'snowflake.png'],
     ['croissant-v2.avif', 'gingerbread.png'], ['danish.avif', 'mandarin.png'],
@@ -50,7 +50,7 @@ async function buildWinter() {
 
   function page(address, title, image, alt, base = '') {
     const meta = {
-      'og:type': 'website', 'og:site_name': 'Заварилось · Лицей', 'og:title': title,
+      'og:type': 'website', 'og:site_name': 'Предсказания к кофе · Лицей', 'og:title': title,
       'og:url': address, 'og:image': image, 'og:image:alt': alt,
     };
     const tags = Object.entries(meta).map(([key,value]) =>
@@ -64,7 +64,7 @@ async function buildWinter() {
     const folder = resolve(winter,'s',slug);
     const address = home + 's/' + slug + '/';
     await mkdir(folder,{recursive:true});
-    await writeFile(resolve(folder,'index.html'),page(address,'Заварилось на Новый год. А у тебя?',home+'assets/cards/'+slug+'.jpg',title+'. '+fortune,'<base href="../../">\n'));
+    await writeFile(resolve(folder,'index.html'),page(address,'Новогодний знак от Лицея. А твой?',home+'assets/cards/'+slug+'.jpg',title+'. '+fortune,'<base href="../../">\n'));
   }
 }
 

@@ -1,7 +1,7 @@
 import {
   CARD_ASSET_FILES as originalAssets, newCardLayout as originalLayout,
   loadCardImages, paintCard, cardPng,
-} from '../zavarilos/assets/share-card-v1.js?v=4';
+} from '../zavarilos/assets/share-card-v1.js?v=5';
 
 export { loadCardImages, paintCard, cardPng };
 

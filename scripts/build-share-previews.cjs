@@ -13,8 +13,8 @@ const escape = value => value.replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt
     await page.goto(local);
     await page.evaluate(() => document.fonts.ready);
     const previews = await page.evaluate(async () => {
-      const { signs } = await import('./assets/signs-v1.js?v=2');
-      const { CARD_ASSET_FILES, CARD_URL, newCardLayout, loadCardImages, paintCard, shareTitle, shareCaption, shareUrl } = await import('./assets/share-card-v1.js?v=4');
+      const { signs } = await import('./assets/signs-v1.js?v=3');
+      const { CARD_ASSET_FILES, CARD_URL, newCardLayout, loadCardImages, paintCard, shareTitle, shareCaption, shareUrl } = await import('./assets/share-card-v1.js?v=5');
       const urls = Object.fromEntries(Object.entries(CARD_ASSET_FILES).map(([key,file]) => [key,new URL('./assets/'+file,location.href).href]));
       urls.logo = document.querySelector('.z5-logo').src;
       const images = await loadCardImages(urls);
@@ -38,12 +38,12 @@ const escape = value => value.replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt
       const directory = resolve(root,'s',item.id);
       await mkdir(directory,{recursive:true});
       await writeFile(resolve(directory,'card.jpg'),Buffer.from(item.jpeg,'base64'));
-      const image = new URL('card.jpg',item.url).href;
+      const image = new URL('card.jpg?v=3',item.url).href;
       const html = `<!doctype html><html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>${escape(item.title)}</title>
 <meta name="description" content="${escape(item.caption)}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Заварилось · Лицей">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Предсказания к кофе · Лицей">
 <meta property="og:title" content="${escape(item.title)}"><meta property="og:description" content="${escape(item.caption)}">
 <meta property="og:url" content="${item.url}"><meta property="og:image" content="${image}">
 <meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1080"><meta property="og:image:height" content="1350">
