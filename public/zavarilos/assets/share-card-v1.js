@@ -1,4 +1,4 @@
-import { signs } from './signs-v1.js?v=3';
+import { signs } from './signs-v1.js?v=4';
 
 export const CARD_URL = 'https://nenesashka.github.io/coffee-oracle/zavarilos/';
 export const CARD_FORMATS = {
@@ -32,7 +32,7 @@ export const CARD_ELEMENTS = {
   logo: {label:'Логотип Лицея',kind:'logo',x:17,y:6.9,size:19,angle:0,color:'#191919'},
   headerNote: {label:'Пометка вверху',kind:'text',x:81,y:7,size:26,angle:0,color:'#191919',fontRatio:.089,align:'right',text:'предсказания к кофе'},
   heading: {label:'Приглашение к предсказанию',kind:'headline',x:50,y:15,size:81,angle:0,color:'#fff0d4',fontRatio:.147,text:'ЧТО ТЕБЯ ЖДЁТ?'},
-  tagline: {label:'Верхняя плашка',kind:'tagline',x:50,y:22.4,size:46,angle:-3,color:'#fff0d4',text:'кажется, это к лучшему'},
+  tagline: {label:'Верхняя плашка',kind:'tagline',x:50,y:22.4,size:46,angle:-3,color:'#fff0d4',text:'кажется, всё будет хорошо'},
   receipt: {label:'Бумага предсказания',kind:'receipt',x:50,y:74.6,size:86,angle:-2.5,color:'#fff0d4'},
   meta: {label:'Подпись на чеке',kind:'meta',x:46,y:63.2,size:69,angle:-2.5,color:'#191919',text:'ЛИЦЕЙ / ТВОЙ ЗНАК'},
   date: {label:'Дата',kind:'text',x:83,y:62,size:13,angle:-2.5,color:'#191919',fontRatio:.19,align:'right',field:'date'},
@@ -337,7 +337,7 @@ export function cardPng(canvas) {
   });
 }
 
-const shareInvitation = 'Жми, чтобы узнать, что заварится у тебя!';
+const shareInvitation = 'Загляни за своим знаком.';
 
 function shareIntro(sign) {
   const title = sign.title;
@@ -352,7 +352,7 @@ export function shareTitle() {
 export function shareUrl(sign) {
   const index = signs.findIndex(([title]) => title === sign.title);
   if (index < 0) return CARD_URL;
-  return CARD_URL + 's/v1-' + String(index + 1).padStart(2,'0') + '/?v=3';
+  return CARD_URL + 's/v1-' + String(index + 1).padStart(2,'0') + '/?v=4';
 }
 
 export function shareCaption(sign) {

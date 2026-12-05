@@ -12,7 +12,7 @@ const assets = resolve(__dirname, '../public/zavarilos-xmas/assets');
     await page.locator('html[data-load-state="ready"]').waitFor({state:'attached'});
     await page.locator('.z5-screen').screenshot({path:resolve(assets,'winter-cup.jpg'),quality:86});
     const images = await page.evaluate(async () => {
-      const winter = await import('./winter.js?v=2');
+      const winter = await import('./winter.js?v=3');
       const urls = Object.fromEntries(Object.entries(winter.CARD_ASSET_FILES).map(([name,file]) => [
         name,new URL('../zavarilos/assets/'+file,document.baseURI).href,
       ]));

@@ -74,7 +74,7 @@
     <span>Готовим кофе…</span>
     <span>Раскладываем имбирное печенье…</span>
     <span>Подвешиваем ёлочные игрушки…</span>
-    <span>Завариваем предсказание…</span>
+    <span>Уже почти готово…</span>
   </figcaption>
 </figure>
 <script>
@@ -261,7 +261,7 @@
   </article>
 </div>
 <div class="z5-load-error" role="status">
-  <span>Коллаж не загрузился</span>
+  <span>Предсказание пока не загрузилось</span>
   <a href="./" id="z5-reload">Попробовать снова</a>
 </div>
 <script>
@@ -270,7 +270,7 @@
     location.reload();
   });
 </script>
-<noscript><p class="z5-no-script">Включи JavaScript, чтобы открыть коллаж</p></noscript>
+<noscript><p class="z5-no-script">Включи JavaScript, чтобы открыть своё предсказание</p></noscript>
 <dialog class="z5-share" aria-labelledby="z5-share-title">
   <div class="z5-share-top"><h2 id="z5-share-title">Поделиться знаком</h2><form method="dialog"><button aria-label="Закрыть" type="submit">×</button></form></div>
   <img class="z5-share-preview" alt="Карточка с предсказанием" hidden>
@@ -282,12 +282,12 @@
     <button class="z5-share-copy" type="button">Копировать подпись</button>
     <button class="z5-share-retry" type="button" hidden>Повторить загрузку PNG</button>
   </div>
-  <p>В Telegram прикрепи PNG и вставь текст в подпись к фото.</p>
+  <p>В Telegram прикрепи картинку и добавь к ней подпись.</p>
   <p class="z5-share-feedback" role="status"></p>
 </dialog>
 <script type="module">
 
-import { signs, CARD_ASSET_FILES, newCardLayout, loadCardImages, paintCard, cardPng, shareCaption, shareCaptionHtml, shareUrl } from './winter.js?v=2';
+import { signs, CARD_ASSET_FILES, newCardLayout, loadCardImages, paintCard, cardPng, shareCaption, shareCaptionHtml, shareUrl } from './winter.js?v=3';
 
 const moscowDate = new Intl.DateTimeFormat('ru-RU', {
   timeZone: 'Europe/Moscow',
@@ -478,7 +478,7 @@ function dailySign(seed) {
     } catch {
       shareAssets = undefined;
       shareRetry.hidden = false;
-      shareFeedback.textContent = 'Карточка пока недоступна. Можно повторить загрузку или скопировать подпись.';
+      shareFeedback.textContent = 'Картинка пока не загрузилась. Попробуй ещё раз или скопируй подпись.';
     }
   }
 
@@ -516,20 +516,20 @@ function dailySign(seed) {
     catch (error) {
       if (error.name !== 'AbortError') {
         showShareFallback();
-        shareFeedback.textContent = 'Зажми картинку и выбери сохранение в «Фото». Также можно скачать PNG.';
+        shareFeedback.textContent = 'Зажми картинку и выбери «Сохранить в Фото» или скачай её.';
       }
     } finally { shareOpen = false; }
   });
   shareFileButton.addEventListener('click',async () => {
     if (shareOpen || !sharePayload) return;
     if (!navigator.share || navigator.canShare?.(sharePayload) === false) {
-      shareFeedback.textContent = 'Скачай PNG и прикрепи его к сообщению.';
+      shareFeedback.textContent = 'Скачай картинку и прикрепи её к сообщению.';
       return;
     }
     shareOpen = true;
     try { await navigator.share(sharePayload); }
     catch (error) {
-      if (error.name !== 'AbortError') shareFeedback.textContent = 'Скачай PNG и прикрепи его к сообщению.';
+      if (error.name !== 'AbortError') shareFeedback.textContent = 'Скачай картинку и прикрепи её к сообщению.';
     } finally { shareOpen = false; }
   });
   shareRetry.addEventListener('click',prepareShare);

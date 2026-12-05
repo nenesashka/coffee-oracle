@@ -1,0 +1,64 @@
+{
+  "checked_on": "2026-12-05",
+  "status": "Editorial adaptation from observed brand examples; full Instagram caption and guest-reply analysis remains incomplete.",
+  "sources": [
+    {
+      "url": "https://www.figma.com/design/kcUN0E2Eh5ElqtWutWhShW/?node-id=560-2",
+      "scope": "Full visible texts in greeting, invitation and gift postcards; individual nodes 489:784, 489:715, 493:548, 523:561, 523:562."
+    },
+    {
+      "url": "https://www.figma.com/design/kcUN0E2Eh5ElqtWutWhShW/?node-id=395-2428",
+      "scope": "Post examples; nodes 391:839, 391:840, 391:828."
+    },
+    {
+      "url": "https://www.figma.com/design/kcUN0E2Eh5ElqtWutWhShW/?node-id=395-2657",
+      "scope": "Story examples, including colloquial phrasing; nodes 395:2695, 395:2698."
+    },
+    {
+      "url": "https://www.instagram.com/lyceum_bakery/",
+      "scope": "Public profile bio and visible post grid only; opening post captions from grid requires login."
+    },
+    {
+      "url": "https://www.instagram.com/lyceum_bakery/p/Dgh6kvcgC7k/",
+      "scope": "Visible opening question of 4 December post; full caption expansion was blocked by browser policy and was not worked around."
+    }
+  ],
+  "observations": [
+    {
+      "evidence": "Brand examples use direct greetings, invitations and first-person plural hospitality.",
+      "application": "Use short phrases, direct address and «мы угостим» for gifts."
+    },
+    {
+      "evidence": "Brand examples alternate polite plural postcards and informal singular invitations.",
+      "application": "Keep the already selected «ты» consistently within this service; do not infer a universal brand rule from mixed examples."
+    },
+    {
+      "evidence": "Observed examples include playful informal words and direct questions.",
+      "application": "Allow occasional short wordplay, while keeping coupon conditions literal."
+    },
+    {
+      "evidence": "The public post opening is a brief conversational question.",
+      "application": "Use light, conversational rhythm; the opening alone does not establish a comprehensive Instagram TOV."
+    }
+  ],
+  "rules": [
+    "A prediction is a brief, warm sentence, not an elaborate invented scene.",
+    "Prefer ordinary words and small everyday pleasures over abstract motivational or therapeutic language.",
+    "Keep functional button names clear and preserve the user-approved main labels.",
+    "Use explicit single-sentence benefit conditions; retain the purchase condition, usage limit and expiry.",
+    "Explain errors without blame and show the next useful action.",
+    "Do not promise a replacement gift after expiry or redemption.",
+    "Avoid generic mysticism, forced slang, excessive intimacy, repeated emojis and multiple exclamation marks."
+  ],
+  "user_fixed_copy": [
+    "кажется, всё будет хорошо",
+    "а ещё тебе подарок",
+    "Перевернуть кружку",
+    "Поделиться"
+  ],
+  "limitations": [
+    "No separately titled formal TOV section was found in the accessible Brand page.",
+    "Full Instagram post captions and brand replies to guests were not accessible; user was asked to supply representative text.",
+    "Editorial rules are an interpretation of the visible examples, not official approval by Lyceum."
+  ]
+}
