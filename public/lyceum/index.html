@@ -229,23 +229,47 @@
 @media(max-height:760px){#zavarilos-stop-motion-v6 .z5-title{font-size:clamp(27px,8.5cqw,38px);margin-top:12px;}}
 @media(max-height:620px){#zavarilos-stop-motion-v6 .z5-title{font-size:27px;margin-top:5px;}}
 
-/* User-edited key screens 01–04 · 06 December. */
-
-#zavarilos-stop-motion-v6 .z5-screen{height:min(720px,100%);padding:10px 23px 46px;}
-#zavarilos-stop-motion-v6 .z5-header{height:58px;flex-shrink:0;}
-#zavarilos-stop-motion-v6 .z5-logo{width:90px;height:32px;}
-#zavarilos-stop-motion-v6 .z5-title{height:56px;display:grid;place-items:center;flex-shrink:0;margin:0;font:400 clamp(30px,12.5cqw,48px)/1 "Visuelt Pro",Arial,sans-serif;letter-spacing:-.0486em;white-space:nowrap;text-align:center;}
-#zavarilos-stop-motion-v6 .z5-tagline{box-sizing:border-box;width:100%;height:26px;flex-shrink:0;max-width:100%;margin:0;padding:0;border:0;background:none;color:var(--z5-cream);font:400 17px/26px "Visuelt Pro",Arial,sans-serif;text-align:center;animation:none;transform:none;}
-#zavarilos-stop-motion-v6 .z5-stage{margin-top:0;}
-#zavarilos-stop-motion-v6 .z5-description{height:35px;min-height:35px;flex-shrink:0;margin:0;display:grid;place-items:center;font-size:17px;}
-#zavarilos-stop-motion-v6 .z5-actions{--z5-action-size:50px;flex-shrink:0;min-height:50px;gap:8px;margin-top:9px;}
-#zavarilos-stop-motion-v6 .z5-result h2{font:400 clamp(24px,8.33cqw,32px)/1.12 "Visuelt Pro",Arial,sans-serif;letter-spacing:-.0295em;}
-#zavarilos-stop-motion-v6 .z5-result p{font-size:clamp(14px,4.36cqw,16.75px);line-height:1.4;}
-#zavarilos-stop-motion-v6 .z5-stamp{font-size:19px;}
+/* Lyceum composition: keep the current typefaces and restore the paper rhythm. */
+#zavarilos-stop-motion-v6 .z5-screen{height:min(775px,100%);padding:20px 23px max(24px,var(--z5-browser-clearance,0px));}
+#zavarilos-stop-motion-v6 .z5-header{height:39px;flex-shrink:0;}
+#zavarilos-stop-motion-v6 .z5-logo{width:104px;height:39px;}
+#zavarilos-stop-motion-v6 .z5-title{min-height:56px;display:grid;place-items:center;flex-shrink:0;margin:20px 0 0;font:400 clamp(30px,12.5cqw,48px)/1.04 "Visuelt Pro",Arial,sans-serif;letter-spacing:-.0486em;white-space:nowrap;text-align:center;}
+#zavarilos-stop-motion-v6 .z5-tagline{box-sizing:border-box;width:max-content;height:auto;max-width:100%;margin:12px auto 0;padding:5px 12px;border:1px solid var(--z5-ink);background:var(--z5-cream);color:var(--z5-ink);font:400 14px/1.2 "Visuelt Pro",Arial,sans-serif;text-align:center;animation:none;transform:rotate(-2deg);}
+#zavarilos-stop-motion-v6 .z5-stage{margin-top:16px;}
+#zavarilos-stop-motion-v6 .z5-description{height:auto;min-height:24px;flex-shrink:0;margin:12px 0 0;display:grid;place-items:center;font-size:17px;}
+#zavarilos-stop-motion-v6 .z5-actions{--z5-action-size:54px;display:grid;grid-template-columns:1fr;align-items:stretch;flex-shrink:0;min-height:54px;gap:12px;margin-top:16px;}
+#zavarilos-stop-motion-v6 .z5-screen[data-view="result"] .z5-actions{grid-template-columns:var(--z5-action-size) minmax(0,1fr) var(--z5-action-size);}
+#zavarilos-stop-motion-v6 .z5-screen[data-view="result"] .z5-main{grid-area:1 / 2;}
+#zavarilos-stop-motion-v6 .z5-download{grid-area:1 / 1;}
+#zavarilos-stop-motion-v6 .z5-qr-toggle{grid-area:1 / 3;}
+#zavarilos-stop-motion-v6 .z5-button{box-sizing:border-box;width:100%;height:var(--z5-action-size);min-height:var(--z5-action-size);padding:0 12px;display:grid;place-items:center;border:1px solid var(--z5-ink);box-shadow:3px 3px 0 var(--z5-ink);font-size:17px;cursor:pointer;}
+#zavarilos-stop-motion-v6 .z5-download,#zavarilos-stop-motion-v6 .z5-qr-toggle{width:var(--z5-action-size);height:var(--z5-action-size);min-height:var(--z5-action-size);padding:0;}
+#zavarilos-stop-motion-v6 .z5-download svg,#zavarilos-stop-motion-v6 .z5-qr-toggle svg{width:24px;height:24px;}
+#zavarilos-stop-motion-v6 .z5-result{transform-origin:50% 0;}
+#zavarilos-stop-motion-v6 .z5-result-paper{min-height:238px;padding:22px 22px 30px;transform:rotate(-2.5deg);}
+#zavarilos-stop-motion-v6 .z5-result h2{margin-top:16px;font:400 clamp(26px,8.35cqw,32px)/1.12 "Visuelt Pro",Arial,sans-serif;letter-spacing:-.0295em;text-wrap:pretty;}
+#zavarilos-stop-motion-v6 .z5-result p{margin-top:12px;font-size:15px;line-height:1.4;text-wrap:pretty;}
+#zavarilos-stop-motion-v6 .z5-stamp{margin-top:28px;font-size:19px;}
 #zavarilos-stop-motion-v6 .z5-paper-layer:last-child{width:120%;--angle:-12deg;--size:1;}
-#zavarilos-stop-motion-v6 .z5-qr-toggle{display:none;place-items:center;flex:0 0 var(--z5-action-size);width:var(--z5-action-size);height:var(--z5-action-size);padding:0;}
-#zavarilos-stop-motion-v6 .z5-qr-toggle svg{width:25px;height:25px;}
+#zavarilos-stop-motion-v6 .z5-qr-toggle{display:none;}
 #zavarilos-stop-motion-v6 .z5-screen[data-view="result"] .z5-qr-toggle{display:grid;}
+@media(max-height:700px){
+ #zavarilos-stop-motion-v6 .z5-screen{padding:12px 23px max(22px,var(--z5-browser-clearance,0px));}
+ #zavarilos-stop-motion-v6 .z5-header{height:32px;}
+ #zavarilos-stop-motion-v6 .z5-logo{width:90px;height:32px;}
+ #zavarilos-stop-motion-v6 .z5-title{min-height:44px;margin-top:10px;}
+ #zavarilos-stop-motion-v6 .z5-tagline{margin-top:8px;padding:4px 10px;font-size:13px;}
+ #zavarilos-stop-motion-v6 .z5-stage{margin-top:12px;}
+ #zavarilos-stop-motion-v6 .z5-description{margin-top:8px;font-size:16px;}
+ #zavarilos-stop-motion-v6 .z5-actions{--z5-action-size:50px;min-height:50px;margin-top:12px;gap:10px;}
+ #zavarilos-stop-motion-v6 .z5-button{font-size:16px;}
+ #zavarilos-stop-motion-v6 .z5-result-paper{min-height:215px;padding:18px 19px 26px;}
+ #zavarilos-stop-motion-v6 .z5-result h2{margin-top:12px;font-size:26px;}
+ #zavarilos-stop-motion-v6 .z5-result p{margin-top:10px;font-size:14px;}
+ #zavarilos-stop-motion-v6 .z5-stamp{margin-top:24px;font-size:17px;}
+}
+@media(max-width:370px){#zavarilos-stop-motion-v6 .z5-screen{padding-inline:19px;}}
+@media(max-height:500px){html,body{overflow:auto;overscroll-behavior:auto;}body{height:auto;min-height:100svh;padding-top:0;}#zavarilos-stop-motion-v6{height:660px;}#zavarilos-stop-motion-v6 .z5-screen{height:660px;}}
 .z5-empty{box-sizing:border-box;width:min(366px,calc(100vw - 24px));height:619px;max-height:calc(100svh - 36px);padding:20px;border:1px solid #252525;background:#ED272E;color:#FFF0D4;box-shadow:4px 5px 0 #252525;font:400 13px/1.4 "Visuelt Pro",Arial,sans-serif;overflow:auto;}
 .z5-empty::backdrop{background:#252525d9;}
 .z5-empty-inner{position:relative;min-height:577px;}
@@ -258,7 +282,7 @@
 .z5-empty-close{position:absolute;right:-8px;top:-8px;width:44px;height:44px;padding:12px;border:0;background:none;color:#FFF0D4;}
 .z5-empty-close svg{width:20px;height:20px;}
 .z5-empty-done{position:absolute;left:0;right:0;top:509px;min-height:50px;border:1.5px solid #252525;background:#FFF0D4;box-shadow:4px 4px 0 #252525;color:#252525;font:400 17px/1.2 "Visuelt Pro",Arial,sans-serif;}
-@media(max-height:620px){#zavarilos-stop-motion-v6 .z5-screen{padding:8px 19px 18px;}#zavarilos-stop-motion-v6 .z5-header{height:42px;}#zavarilos-stop-motion-v6 .z5-title{height:48px;}#zavarilos-stop-motion-v6 .z5-tagline{font-size:15px;}#zavarilos-stop-motion-v6 .z5-stamp{font-size:15px;}}
+
 </style>
 <style>
 /* Lyceum release: final spacing and direct system sharing */
@@ -269,10 +293,7 @@
 .z5-empty-shape{width:128px;height:120px;top:187px;}
 .z5-empty-shape>svg{width:40px;height:40px;left:44px;top:40px;}
 .z5-empty-done{top:339px;}
-#zavarilos-stop-motion-v6 .z5-tagline{font-size:clamp(13px,3.8cqw,17px);}
-#zavarilos-stop-motion-v6 .z5-screen{padding-bottom:max(24px,var(--z5-browser-clearance,0px));}
 #zavarilos-stop-motion-v6 .z5-result h2{text-transform:none;}
-#zavarilos-stop-motion-v6 .z5-stamp{margin-top:22px;}
 @media(max-height:500px){.z5-empty{max-height:calc(100svh - 24px);}.z5-empty-inner{min-height:392px;}}
 </style>
 <div id="zavarilos-stop-motion-v6" inert>
@@ -415,15 +436,18 @@ function dailySign(seed) {
     place(pieces.coffeeStamp,W*.43,H-W*.17-8,W*.17,W*.17,7,2.4);
     const c=place(cup,W*.18,mix(heroH*.18,openH*.26),W*.80,W*.80,-2,1.9);
     const paper=root.querySelector('.z5-paper');Object.assign(paper.style,{left:W*.10+'px',top:(H-heroH*.80)/2+'px',width:W*.80+'px',height:heroH*.80+'px'});
-    const cardWidth=W;
+    const cardWidth=W*.90;
     result.style.left=(W-cardWidth)/2+'px';
     result.style.width=cardWidth+'px';
     // Center the receipt itself, allowing for titles and predictions of different lengths.
     const cardHeight = result.offsetHeight;
-    const visualCenter = availableHeight * .55;
-    const minimumTop = 5;
-    const maximumTop = Math.max(minimumTop, availableHeight - cardHeight - 12);
-    result.style.top = clamp(visualCenter - cardHeight / 2, minimumTop, maximumTop) + 'px';
+    const cardScale = Math.min(1, Math.max(100, availableHeight - 40) / cardHeight);
+    result.style.scale = cardScale;
+    const fittedHeight = cardHeight * cardScale;
+    const visualCenter = availableHeight * .53;
+    const minimumTop = 12;
+    const maximumTop = Math.max(minimumTop, availableHeight - fittedHeight - 18);
+    result.style.top = clamp(visualCenter - fittedHeight / 2, minimumTop, maximumTop) + 'px';
     root.querySelectorAll('.z5-coffee-drop').forEach((el,i)=>{el.style.left=c.x+c.w*.24+i*14+'px';el.style.top=Math.min(H-30,c.y+c.w*.69+i*13+Math.max(0,frameIndex-2)*9)+'px';el.style.transform='rotate('+(i*11-15)+'deg)';});
   }
   function setSpread(value){spread=value;layout();}
