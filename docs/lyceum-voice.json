@@ -48,7 +48,8 @@
     "Use explicit single-sentence benefit conditions; retain the purchase condition, usage limit and expiry.",
     "Explain errors without blame and show the next useful action.",
     "Do not promise a replacement gift after expiry or redemption.",
-    "Avoid generic mysticism, forced slang, excessive intimacy, repeated emojis and multiple exclamation marks."
+    "Avoid generic mysticism, forced slang, excessive intimacy, repeated emojis and multiple exclamation marks.",
+    "User correction 2026-12-08: name signs directly, for example «Хорошая встреча» and «Пауза», without the repeated «К…» construction"
   ],
   "user_fixed_copy": [
     "кажется, всё будет хорошо",
@@ -60,5 +61,6 @@
     "No separately titled formal TOV section was found in the accessible Brand page.",
     "Full Instagram post captions and brand replies to guests were not accessible; user was asked to supply representative text.",
     "Editorial rules are an interpretation of the visible examples, not official approval by Lyceum."
-  ]
+  ],
+  "copy_revision": "2026-12-08 · ordinary edition: short noun headings without «К…», no sentence-final periods"
 }

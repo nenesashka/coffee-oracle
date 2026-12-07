@@ -1,4 +1,4 @@
-import { signs } from './signs-v1.js?v=4';
+import { signs } from './signs-v1.js?v=5';
 
 export const CARD_URL = 'https://nenesashka.github.io/coffee-oracle/lyceum/';
 export const CARD_FORMATS = {
@@ -343,7 +343,7 @@ const shareInvitation = 'Загляни за своим знаком';
 
 function shareIntro(sign) {
   const title = sign.title;
-  const clause = title.startsWith('К ') ? 'к ' + title.slice(2) : '«' + title + '»';
+  const clause = '«' + title + '»';
   return 'Мой знак от Лицея — ' + clause + ' :)';
 }
 
@@ -354,7 +354,7 @@ export function shareTitle() {
 export function shareUrl(sign) {
   const index = signs.findIndex(([title]) => title === sign.title);
   if (index < 0) return CARD_URL;
-  return CARD_URL + 's/v1-' + String(index + 1).padStart(2,'0') + '/?v=4';
+  return CARD_URL + 's/v1-' + String(index + 1).padStart(2,'0') + '/?v=5';
 }
 
 export function shareCaption(sign) {

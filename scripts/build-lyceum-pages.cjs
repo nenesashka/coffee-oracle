@@ -13,11 +13,11 @@ const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&q
    s=s.replace(/<title>[\s\S]*?<\/title>/,`<title>${esc(title)}</title>`).replace(/<meta name="description"[^>]*>/,`<meta name="description" content="${esc(description)}">`);
    return s;
   }
-  await writeFile(resolve(root,'index.html'),page(home,route==='lyceum'?'Предсказания к кофе · Лицей':'Новогодние предсказания к кофе · Лицей','Переверни кружку и узнай свой знак',home+'s/v1-01/card.jpg'));
+  await writeFile(resolve(root,'index.html'),page(home,route==='lyceum'?'Предсказания к кофе · Лицей':'Новогодние предсказания к кофе · Лицей','Переверни кружку и узнай свой знак',home+'s/v1-01/card.jpg'+(route==='lyceum'?'?v=5':'')));
   for(const [[title,text],i] of signs.map((s,i)=>[s,i])){
    const slug='v1-'+String(i+1).padStart(2,'0'),dir=resolve(root,'s',slug),url=home+'s/'+slug+'/';
    await mkdir(dir,{recursive:true});
-   await writeFile(resolve(dir,'index.html'),page(url,'Мой знак от Лицея — а твой?',title+' — '+text,url+'card.jpg','<base href="../../">\n',i));
+   await writeFile(resolve(dir,'index.html'),page(url,'Мой знак от Лицея — а твой?',title+' — '+text,url+'card.jpg'+(route==='lyceum'?'?v=5':''),'<base href="../../">\n',i));
   }
   console.log(route+': '+signs.length+' share pages');
  }
