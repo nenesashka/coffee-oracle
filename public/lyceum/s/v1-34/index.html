@@ -230,12 +230,13 @@
 @media(max-height:760px){#zavarilos-stop-motion-v6 .z5-title{font-size:clamp(27px,8.5cqw,38px);margin-top:12px;}}
 @media(max-height:620px){#zavarilos-stop-motion-v6 .z5-title{font-size:27px;margin-top:5px;}}
 
+@keyframes z5-tagline-paper{0%,100%{transform:translate(0,0) rotate(-2deg);}25%{transform:translate(1px,-1px) rotate(-2.8deg);}50%{transform:translate(-1px,1px) rotate(-1.3deg);}75%{transform:translate(1px,0) rotate(-2.4deg);}}
 /* Lyceum composition: keep the current typefaces and restore the paper rhythm. */
 #zavarilos-stop-motion-v6 .z5-screen{height:min(775px,100%);padding:20px 23px max(24px,var(--z5-browser-clearance,0px));}
 #zavarilos-stop-motion-v6 .z5-header{height:39px;flex-shrink:0;}
 #zavarilos-stop-motion-v6 .z5-logo{width:104px;height:39px;}
 #zavarilos-stop-motion-v6 .z5-title{min-height:56px;display:grid;place-items:center;flex-shrink:0;margin:20px 0 0;font:400 clamp(30px,12.5cqw,48px)/1.04 "Visuelt Pro",Arial,sans-serif;letter-spacing:-.0486em;white-space:nowrap;text-align:center;}
-#zavarilos-stop-motion-v6 .z5-tagline{box-sizing:border-box;width:max-content;height:auto;max-width:100%;margin:12px auto 0;padding:5px 12px;border:1px solid var(--z5-ink);background:var(--z5-cream);color:var(--z5-ink);font:400 14px/1.2 "Visuelt Pro",Arial,sans-serif;text-align:center;animation:none;transform:rotate(-2deg);}
+#zavarilos-stop-motion-v6 .z5-tagline{box-sizing:border-box;width:max-content;height:auto;max-width:100%;margin:12px auto 0;padding:5px 12px;border:1px solid var(--z5-ink);background:var(--z5-cream);color:var(--z5-ink);font:400 14px/1.2 "Visuelt Pro",Arial,sans-serif;text-align:center;animation:z5-tagline-paper 2.8s steps(1,end) infinite;transform:rotate(-2deg);}
 #zavarilos-stop-motion-v6 .z5-stage{margin-top:16px;}
 #zavarilos-stop-motion-v6 .z5-description{height:auto;min-height:24px;flex-shrink:0;margin:12px 0 0;display:grid;place-items:center;font-size:17px;}
 #zavarilos-stop-motion-v6 .z5-actions{--z5-action-size:54px;display:grid;grid-template-columns:1fr;align-items:stretch;flex-shrink:0;min-height:54px;gap:12px;margin-top:16px;}
